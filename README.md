@@ -6,7 +6,7 @@
 - 부품에 마우스를 올리면 한국어 설명이 나옵니다.
 - 단계 가이드와 탐구 질문으로 원리를 따라갈 수 있습니다.
 
-**바로 보기**: https://qksrhrrltnf-ctrl.github.io/anatomy-casebook/
+**바로 보기**: https://techedu-lab.github.io/anatomy-casebook/
 
 ## 들어 있는 자료
 
@@ -38,4 +38,4 @@
 
 그림과 공통 키트는 [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)(MIT License, Copyright (c) 2026 Ryan)를 바탕으로 만들었습니다. 이 사례집도 MIT License를 따르므로 수업에 자유롭게 쓰고 고쳐 쓸 수 있습니다.
 
-페이지 소스는 [qksrhrrltnf-ctrl/anatomy](https://github.com/qksrhrrltnf-ctrl/anatomy)에 있습니다.
+페이지 소스는 [techedu-lab/anatomy](https://github.com/techedu-lab/anatomy)에 있습니다.
